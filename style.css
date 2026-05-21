@@ -351,6 +351,8 @@ section {
 #img-18 { width: 660px; }
 #img-19 { width: 505px; }
 #img-20 { width: 585px; }
+#img-21 { width: 600px; }
+#img-22 { width: 640px; }
 
 
 /* =============================================
@@ -398,7 +400,7 @@ section {
     #img-1, #img-2, #img-3, #img-4, #img-5,
     #img-6, #img-7, #img-8, #img-9, #img-10,
     #img-11, #img-12, #img-13, #img-14, #img-15,
-    #img-16, #img-17, #img-18, #img-19, #img-20 {
+    #img-16, #img-17, #img-18, #img-19, #img-20, #img-21, #img-22 {
         width: 70%;
         max-width: 400px;
     }
@@ -495,7 +497,7 @@ section {
     #img-1, #img-2, #img-3, #img-4, #img-5,
     #img-6, #img-7, #img-8, #img-9, #img-10,
     #img-11, #img-12, #img-13, #img-14, #img-15,
-    #img-16, #img-17, #img-18, #img-19, #img-20 {
+    #img-16, #img-17, #img-18, #img-19, #img-20, #img-21, #img-22 {
         width: 90%;
         height: auto;
     }
