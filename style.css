@@ -12,12 +12,28 @@
 .header-left {
     display: flex;
     align-items: center;
+    flex-direction: row;
+    gap: 10px;
 }
+
+
+.footer {
+    margin-top: 50px;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 1rem;
+    line-height: 1.9;
+    color: #adadad;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 
 .row {
     display: flex;
     gap: 20px;
-    margin-left: -70px;
+    justify-content: center;
 }
 
 .box {
@@ -103,8 +119,11 @@ main {
     min-height: 80vh;
     background-color: #123560;
     overflow: hidden;
-    padding-bottom: 40px;
-    display: flow-root;
+    padding: 0 40px 40px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /* ── Apps directory grid ── */
@@ -173,7 +192,10 @@ a:visited {
     color: #F5f5f5;
     font-size: 3rem;
 }
-
+.welcome {
+    text-align: center !important;
+    width: 100%;
+}
 #feature-header {
     text-align: center;
     font-size: 3rem;
@@ -195,15 +217,18 @@ h2 {
     font-size: 1.3rem;
     line-height: 2;
     color: #d1d1d1;
+    max-width: 650px;
+    margin: 0 auto;
+    text-align: left;
 }
 
 section {
     width: 80%;
-    margin: 40px 100px;
+    margin: 40px auto;
 }
 
 .intro {
-    width: 95%;
+    text-align: center;
 }
 
 .intro a:hover {
@@ -228,9 +253,13 @@ section {
 }
 
 .feature-row {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
     gap: 40px;
+
+    width: 100%;
+    max-width: 2000px;
+    padding: 0 20px;
 }
 
 .box-img {
@@ -293,6 +322,11 @@ section {
     border: 3px solid black;
     box-shadow: 0 20px 20px 5px rgba(0,0,0,0.25);
     transition: all 0.5s ease;
+
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    
 }
 
 .box-img img:hover {
@@ -330,29 +364,6 @@ section {
     display: block;
     border: 3px solid grey;
 }
-
-#img-1  { width: 550px; }
-#img-2  { width: 745px; }
-#img-3  { width: 680px; }
-#img-4  { width: 680px; }
-#img-5  { width: 500px; }
-#img-6  { width: 500px; }
-#img-7  { width: 680px; }
-#img-8  { width: 680px; }
-#img-9  { width: 680px; }
-#img-10 { width: 680px; }
-#img-11 { width: 630px; }
-#img-12 { width: 600px; }
-#img-13 { width: 600px; }
-#img-14 { width: 670px; }
-#img-15 { width: 670px; }
-#img-16 { width: 615px; }
-#img-17 { width: 640px; }
-#img-18 { width: 660px; }
-#img-19 { width: 505px; }
-#img-20 { width: 585px; }
-#img-21 { width: 600px; }
-#img-22 { width: 640px; }
 
 
 /* =============================================
@@ -415,6 +426,10 @@ section {
         margin-right: -15px;
         margin-top: -10px;
     }
+
+       .footer {
+    font-size: 0.9rem;
+}
 }
 
 
@@ -425,6 +440,10 @@ section {
     html {
         background: linear-gradient(to bottom, #BD3039 25vh, #123560 25vh);
     }
+
+      .footer {
+    font-size: 0.8rem;
+}
 
       .row
      {
@@ -513,7 +532,7 @@ section {
     #my-logo {
         width: 50px;
         height: 50px;
-        margin-right: 0;
+        margin-right: -10px;
         margin-top: -5px;
     }
 }
@@ -530,6 +549,7 @@ section {
         padding: 6px 8px;
         margin-inline-end: 4px;
     }
+
 
     #h1-home { font-size: 1.7rem; }
     #feature-header { font-size: 1.7rem; }
