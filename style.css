@@ -151,6 +151,14 @@ main {
     transform: translateY(-3px);
 }
 
+.last-updated {
+    text-align: center;
+    color: #8f96a3;
+    font-size: 0.9rem;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
 .app-card:visited {
     color: inherit;
     text-decoration: none;
@@ -443,6 +451,9 @@ section {
     font-size: 0.9rem;
     margin-top: 20px;
 }
+.last-updated {
+    font-size: 0.8rem
+}
 }
 
 
@@ -457,6 +468,9 @@ section {
       .footer {
     font-size: 0.8rem;
     margin-top: 10px;
+}
+.last-updated {
+    font-size: 0.7rem
 }
 .features-section {
     margin-top: 2rem;
