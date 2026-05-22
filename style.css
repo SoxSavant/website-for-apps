@@ -192,26 +192,23 @@ a:visited {
     color: #F5f5f5;
     font-size: 3rem;
 }
-.welcome {
-    text-align: center !important;
-    width: 100%;
-}
-#feature-header {
+
+.intro-section {
     text-align: center;
-    font-size: 3rem;
-    color: #F5f5f5;
+    margin-bottom: 0rem;
 }
 
-#subheader {
-    font-size: 1.2rem;
+.features-section {
     text-align: center;
-    color: #aca9a9;
-    margin-top: 10px;
+    margin-top: -2rem;
+    margin-bottom: -2rem;
 }
 
 h2 {
     font-size: 2rem;
+    margin: 0 auto;
 }
+
 
 .paragraph-intro {
     font-size: 1.3rem;
@@ -222,9 +219,24 @@ h2 {
     text-align: left;
 }
 
+#feature-header {
+    text-align: center;
+    font-size: 3rem;
+    color: #F5f5f5;
+    margin-top: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+#subheader {
+    font-size: 1.2rem;
+    text-align: center;
+    color: #d1d1d1;
+    margin: 0 0 2rem 0;
+}
+
 section {
     width: 80%;
-    margin: 40px auto;
+    margin: 0px auto;
 }
 
 .intro {
@@ -429,6 +441,7 @@ section {
 
        .footer {
     font-size: 0.9rem;
+    margin-top: 20px;
 }
 }
 
@@ -443,11 +456,15 @@ section {
 
       .footer {
     font-size: 0.8rem;
+    margin-top: 10px;
 }
-
+.features-section {
+    margin-top: 2rem;
+    margin-bottom: -1rem;
+}
 main {
-    padding: 0;
-}
+        padding: 0 40px 40px;
+    }
 
       .row
      {
