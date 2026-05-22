@@ -495,8 +495,11 @@ main {
         margin: 20px auto;
     }
 
-    #h1-home { font-size: 2rem; }
-    #feature-header { font-size: 2rem; }
+    #h1-home { font-size: 2rem; 
+    margin-top: -1rem;
+}
+    #feature-header { font-size: 2rem; 
+    margin-top: -0.8rem;}
     #subheader { font-size: 1.0rem; }
     h2 { font-size: 1.6rem; }
 
