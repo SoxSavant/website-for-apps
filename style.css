@@ -514,7 +514,6 @@ main {
     padding: 0;
 }
 
-    .box-img { width: 100%; align-items: center; }
     .box-img h2 { font-size: 1.8rem; margin-top: 25px; margin-bottom: 20px; }
 
     .logo { width: 80px; margin: 15px; }
@@ -542,6 +541,7 @@ main {
 .box-img img {
     width: 100%;
     max-width: none;
+    border-radius: 10px;
 }
 }
 
