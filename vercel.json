@@ -3,6 +3,7 @@
     { "source": "/", "destination": "/index.html" },
     { "source": "/hitting", "destination": "/hitting.html" },
     { "source": "/pitching", "destination": "/pitching.html" },
+    { "source": "/analysis", "destination": "/analysis.html" },
     { "source": "/profile_cards", "destination": "/profile_cards.html" }
   ]
 }
