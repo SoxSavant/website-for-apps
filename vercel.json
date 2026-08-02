@@ -1,8 +1,8 @@
 {
   "rewrites": [
     { "source": "/", "destination": "/index.html" },
-    { "source": "/hitting", "destination": "/hitting.html" },
-    { "source": "/pitching", "destination": "/pitching.html" },
+    { "source": "/database", "destination": "/database.html" },
+    { "source": "/tools", "destination": "/tools.html" },
     { "source": "/analysis", "destination": "/analysis.html" },
     { "source": "/profile_cards", "destination": "/profile_cards.html" }
   ]
