@@ -135,6 +135,11 @@ main {
     overflow: hidden;
 }
 
+.adsbygoogle {
+    max-width: 100%;
+    overflow: hidden;
+}
+
 .app-card {
     display: block;
     background-color: rgba(255, 255, 255, 0.05);
