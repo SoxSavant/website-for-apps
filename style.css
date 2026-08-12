@@ -241,11 +241,14 @@ h2 {
     margin-bottom: 0.5rem;
 }
 
-#subheader {
+.subheader {
     font-size: 1.2rem;
     text-align: center;
     color: #d1d1d1;
     margin: 0 0 2rem 0;
+}
+#subheader-2 {
+    margin: -1rem 0 1rem 0;
 }
 
 section {
@@ -420,7 +423,7 @@ section {
 
     #h1-home { font-size: 2rem; }
     #feature-header { font-size: 2rem; }
-    #subheader { font-size: 1.1rem; }
+    .subheader { font-size: 1.1rem; }
 
     h2 { font-size: 1.5rem; }
 
@@ -537,7 +540,7 @@ main {
 }
     #feature-header { font-size: 1.8rem; 
     margin-top: -0.8rem;}
-    #subheader { font-size: 1.0rem; }
+    .subheader { font-size: 1.0rem; }
     h2 { font-size: 1.6rem; }
 
     .paragraph { font-size: 1.1rem; line-height: 1.8; }
@@ -603,7 +606,7 @@ main {
 
     #h1-home { font-size: 1.2rem; }
     #feature-header { font-size: 1.2rem; }
-    #subheader { font-size: 0.8rem; }
+    .subheader { font-size: 0.8rem; }
 
     .paragraph { font-size: 1rem; }
     .paragraph-intro { font-size: 1rem; }
